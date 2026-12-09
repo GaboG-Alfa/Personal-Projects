@@ -1,0 +1,3 @@
+SELECT 10 % 5;
+
+SELECT 10 % 3;
